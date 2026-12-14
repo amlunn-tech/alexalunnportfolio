@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BJGHL7R1XL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-BJGHL7R1XL');
+</script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Alexa Lunn: Application Analyst working on deployment validation and AI agent test automation in financial services.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <title>Alexa Lunn | Portfolio</title>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#about" class="logo">Alexa Lunn's Portfolio</a>
+                <ul>
+                    <li><a href="#experience">Experience</a></li>
+                    <li class="dropdown">
+                        <a href="#ai-project" class="dropbtn">Projects</a>
+                        <div class="dropdown-content">
+                            <a href="#ai-project">AI Test Automation Agent</a>
+                            <a href="Website/index.html">QU Parking</a>
+                            <a href="Final%20Project/index.html">Final Project</a>
+                            <a href="#projects">View More</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#skills" class="dropbtn">Certifications</a>
+                        <div class="dropdown-content">
+                            <a href="mendixcertification.pdf" target="_blank">Mendix Rapid Developer</a>
+                            <a href="fowcert.jpg" target="_blank">Foundations of Web Development</a>
+                            <a href="gacert.jpg" target="_blank">Google Analytics</a>
+                            <a href="#skills">View All</a>
+                        </div>
+                    </li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="amlresume.pdf" target="_blank">Resume</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about" class="hero">
+        <div class="container hero-content">
+            <img src="headshot.jpg" alt="Alexa Lunn" class="profile-photo">
+            <div class="about-text">
+                <h1>Alexa Marie Lunn</h1>
+                <h2>Application Analyst at COCC <br>
+                    Master of Business Administration (MBA), concentration in AI — Anticipated May 2027</h2>
+                <p>
+                    I'm an Application Analyst at COCC, a core banking and technology provider for community banks
+                    and credit unions. I work between our developers and our stakeholders: I scope each release,
+                    test the product once development is complete, and make sure only what's ready goes to end
+                    users. Every day I brief stakeholders and executive leadership on progress and blockers so we
+                    hit our deadlines.
+                </p>
+                <p>
+                    I also build with AI. I deployed an AI agent that turns plain-language test scripts into
+                    automated tests, and I'm most interested in putting AI into real business processes reliably:
+                    scoping it, validating it, and proving it works. I earned my B.S. in Computer Information
+                    Systems and Business Analytics from Quinnipiac University in May 2026.
+                </p>
+                <div class="award-badge">
+                    <span class="award-label">Award</span>
+                    Bruce Saulnier Computer Information Systems Outstanding Senior Award, Quinnipiac University (2026)
+                </div>
+                <div class="hero-buttons">
+                    <a href="#ai-project" class="button primary">See My AI Project</a>
+                    <a href="amlresume.pdf" target="_blank" class="button secondary">View Resume</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2>Experience</h2>
+            <p class="subtitle">COCC, Southington, CT &middot; Summer 2025 &ndash; Present</p>
+
+            <div class="timeline">
+                <div class="timeline-item current">
+                    <div class="timeline-date">Fall 2026 &ndash; Present</div>
+                    <h3>Application Analyst I</h3>
+                    <ul>
+                        <li>Manage delivery for a team of developers, tracking progress and keeping work unblocked from build through release</li>
+                        <li>Test each product once development is complete, catching defects before release to end users</li>
+                        <li>Scope releases with stakeholders, separating must-have production features from nice-to-haves sequenced into later waves</li>
+                        <li>Brief stakeholders and C-suite leadership daily on progress, risks, and blockers</li>
+                        <li>Deployed an AI agent that automates test execution, with peer code review on every change</li>
+                    </ul>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Summer 2026</div>
+                    <h3>Software Developer Intern</h3>
+                    <ul>
+                        <li>Developed and modified AI agents to automate software testing</li>
+                        <li>Built an Excel dashboard of AI token usage to surface trends and cost-saving opportunities</li>
+                    </ul>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Summer 2025 &ndash; Fall 2025</div>
+                    <h3>Business Analyst Intern</h3>
+                    <ul>
+                        <li>Led an internal audit that found five unbilled financial institutions</li>
+                        <li>Analyzed payment trends (Real-Time Payments, FedNow, ACH, wires, checks) for product teams</li>
+                        <li>Rebuilt a Smartsheet tracker to monitor product implementation status</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED AI PROJECT -->
+    <section id="ai-project" class="featured">
+        <div class="container">
+            <h2>Featured Project</h2>
+            <p class="subtitle">How I put an AI agent to work in our testing process.</p>
+
+            <article class="case-study">
+                <h3>AI Test Automation Agent</h3>
+                <div class="tags">
+                    <span>AI agents</span><span>GitLab Duo</span><span>VS Code</span><span>Test automation</span>
+                </div>
+
+                <div class="flow">
+                    <div class="step"><b>1. Write the test</b>Plain language: "do X, click Y, expect Z"</div>
+                    <div class="step"><b>2. Agent codes it</b>Turns each step into executable test code</div>
+                    <div class="step"><b>3. Agent runs it</b>Against our real systems and databases</div>
+                    <div class="step"><b>4. Evidence + review</b>Pass/fail report with screenshots, then peer code review</div>
+                </div>
+
+                <div class="case-grid">
+                    <div>
+                        <h4>The problem</h4>
+                        <p>Before every release, our team ran test cases by hand, step by step. It was slow, repetitive, and pulled time away from catching the defects that actually matter.</p>
+                    </div>
+                    <div>
+                        <h4>What I built</h4>
+                        <p>An AI agent that takes a test written in plain language, writes the code to run it, executes it, and reports back what passed and what broke. I defined its behavior in a SKILL.md instruction file, so anyone on the team can write a test without coding it.</p>
+                    </div>
+                    <div>
+                        <h4>How I made sure it was right</h4>
+                        <p>AI-written tests can "pass" while checking the wrong thing, so I built in two checks. Every change goes through a merge request reviewed by someone who didn't write it, and every run produces a step-by-step report with screenshots. When a run showed the agent had misread a step, I refined its instructions.</p>
+                    </div>
+                    <div>
+                        <h4>The result</h4>
+                        <p>Testing that used to be manual now runs on its own, with evidence for every step.
+                        <!-- EDIT: add your real numbers here, e.g. "cut a full test cycle from X hours to Y" or "covers N test cases per release" --></p>
+                    </div>
+                </div>
+
+                <p class="case-lesson"><strong>What I learned:</strong> deploying AI is less about the model and more about the process around it: clear instructions, defined expected outcomes, and checks that make the results trustworthy.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- COURSEWORK PROJECTS (your original projects) -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Web Development Projects</h2>
+            <p class="subtitle">Coursework in HTML/CSS, responsive design, and practical problem-solving.</p>
+
+            <div class="project-grid">
+                <div class="project-card" id="qu-Parking">
+                    <h3>QU Parking</h3>
+                    <p>For this project, I was tasked with identifying a problem at Quinnipiac University and developing a solution. I focused on campus parking challenges and created an interactive website that allows users to view available parking options and navigate the campus more efficiently.</p>
+                    <a href="Website/index.html" class="card-link">View Project &rarr;</a>
+                </div>
+
+                <div class="project-card" id="final-project">
+                    <h3>Final Project</h3>
+                    <p>A comprehensive, multi page business site for small business "Saige and Solder", utilizing all the HTML, CSS, and design skills learned throughout the semester.</p>
+                    <a href="Final%20Project/index.html" class="card-link">View Project &rarr;</a>
+                </div>
+
+                <div class="project-card">
+                    <h3>Responsive Layout Design</h3>
+                    <p>This responsive website was designed featuring a vertical layout that adapts seamlessly across devices, the site showcases the event details, including the date, time, and venue, ensuring an optimal user experience on both mobile and desktop platforms.</p>
+                    <a href="responsive%20%28vertical%29/index.html" class="card-link">View Project &rarr;</a>
+                </div>
+
+                <div class="project-card">
+                    <h3>Creating Three Columns</h3>
+                    <p>A website featuring a three column responsive grid layout, designed for complex content display, demonstrating navigation menus, featured project sections with images and descriptions, and a footer for supporting information.</p>
+                    <a href="Three-columns/index.html" class="card-link">View Project &rarr;</a>
+                </div>
+
+                <div class="project-card">
+                    <h3>Creating Two Columns &amp; Navigation</h3>
+                    <p>Two projects showcasing responsive web development using HTML and CSS with CSS Grid, Flexbox, and two-column layouts. Both use Media Queries to ensure seamless display and optimal user experience across all devices, from mobile phones to desktops.</p>
+                    <p style="margin-bottom: 5px;"><strong>Project 1:</strong> <a href="two-columns/index.html" class="card-link">Two Column Layout &rarr;</a></p>
+                    <p style="margin-bottom: 0;"><strong>Project 2:</strong> <a href="Navbar/index.html" class="card-link">Two Column Navigation Bar &rarr;</a></p>
+                </div>
+
+                <div class="project-card" id="foundational-projects">
+                    <h3>Creating Basic HTML &amp; CSS Site</h3>
+                    <p>A foundational web project built using core HTML and custom CSS to create a clean, responsive informational page about the town of Hamden, CT.</p>
+                    <a href="Sleeping%20Giant/index.html" class="card-link">View Project &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="skills" class="skills-certifications">
+        <div class="container">
+            <h2>Certifications</h2>
+            <div class="skills-grid">
+
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="Mendixlogo.jpg" alt="Mendix Rapid Developer badge" class="cert-logo">
+                            <h3>Mendix Rapid Developer</h3>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Rapid Developer Certified</h3>
+                            <p>Validates core skills in low-code application development on the Mendix platform: designing domain models, building pages and microflows, configuring security, and deploying applications that meet business needs. Earned September 2025.</p>
+                            <a href="mendixcertification.pdf" target="_blank" class="cert-link">View Credential &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="FOB.jpg" alt="Foundations of Web Development Level III badge" class="cert-logo">
+                            <h3>Foundations of Web Development</h3>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Web Foundation Certified</h3>
+                            <p>Level III micro-credential issued by Quinnipiac University, demonstrating skills in client-side and server-side programming, responsive design, accessibility, database integration, security, and web analytics.</p>
+                            <a href="fowcert.jpg" target="_blank" class="cert-link">View Credential &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <img src="ga.jpg" alt="Google Analytics Certified badge" class="cert-logo">
+                            <h3>Google Analytics 4 (GA4)</h3>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>GA4 Certified Analyst</h3>
+                            <p>Google certification in setting up and managing GA4 properties, analyzing website and app data, and using reporting to make data-informed decisions. Issued October 2025.</p>
+                            <a href="gacert.jpg" target="_blank" class="cert-link">View Credential &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div id="contact" class="container footer-content">
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <p>I'm interested in roles deploying AI into real business processes. Feel free to reach out.</p>
+            </div>
+            <div class="contact-links">
+                <!-- EDIT: swap in a personal email so this keeps working after graduation -->
+                <a href="mailto:alexa.lunn@qu.edu" class="contact-link email">Email Me</a>
+                <a href="https://www.linkedin.com/in/alexalunn/" target="_blank" class="contact-link linkedin">LinkedIn</a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Alexa Lunn</p>
+        </div>
+    </footer>
+
+</body>
+</html>
