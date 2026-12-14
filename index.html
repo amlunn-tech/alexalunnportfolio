@@ -16,6 +16,17 @@
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
     <title>Alexa Lunn | Portfolio</title>
+    <style>
+        .jobs { max-width: 820px; margin: 0 auto; text-align: left; }
+        .job { background: #fff; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06); padding: 22px 26px; margin-bottom: 18px; }
+        .job-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; }
+        .job-head h3 { color: #2c3e50; font-size: 1.2em; margin: 0; }
+        .job-date { color: #777; font-size: 0.9em; white-space: nowrap; }
+        .job-co { color: #007bff; font-size: 0.95em; margin: 2px 0 10px; }
+        .job ul { padding-left: 20px; color: #555; }
+        .job li { margin-bottom: 5px; }
+        .experience h2 { margin-bottom: 30px; }
+    </style>
 </head>
 <body>
 
@@ -87,35 +98,45 @@
     <section id="experience" class="experience">
         <div class="container">
             <h2>Experience</h2>
-            <p class="subtitle">COCC, Southington, CT &middot; Summer 2025 &ndash; Present</p>
 
-            <div class="timeline">
-                <div class="timeline-item current">
-                    <div class="timeline-date">Fall 2026 &ndash; Present</div>
-                    <h3>Application Analyst I</h3>
+            <div class="jobs">
+                <div class="job">
+                    <div class="job-head">
+                        <h3>Application Analyst I</h3>
+                        <span class="job-date">Fall 2026 &ndash; Present</span>
+                    </div>
+                    <p class="job-co">COCC &middot; Southington, CT</p>
                     <ul>
-                        <li>Manage delivery for a team of developers, tracking progress and keeping work unblocked from build through release</li>
-                        <li>Test each product once development is complete, catching defects before release to end users</li>
-                        <li>Scope releases with stakeholders, separating must-have production features from nice-to-haves sequenced into later waves</li>
-                        <li>Brief stakeholders and C-suite leadership daily on progress, risks, and blockers</li>
-                        <li>Deployed an AI agent that automates test execution, with peer code review on every change</li>
+                        <li>Test each release once development is done, before it goes out to users</li>
+                        <li>Manage day-to-day work for our development team and flag blockers early</li>
+                        <li>Give daily updates to stakeholders and leadership on where we stand and what's ready to launch</li>
+                        <li>Decide with stakeholders which features have to ship now and which can wait for a later release</li>
+                        <li>Set up an AI agent that runs our test scripts automatically</li>
                     </ul>
                 </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">Summer 2026</div>
-                    <h3>Software Developer Intern</h3>
+
+                <div class="job">
+                    <div class="job-head">
+                        <h3>Software Developer Intern</h3>
+                        <span class="job-date">Summer 2026</span>
+                    </div>
+                    <p class="job-co">COCC &middot; Southington, CT</p>
                     <ul>
-                        <li>Developed and modified AI agents to automate software testing</li>
-                        <li>Built an Excel dashboard of AI token usage to surface trends and cost-saving opportunities</li>
+                        <li>Built and adjusted AI agents to help automate software testing</li>
+                        <li>Made an Excel dashboard to track our AI token usage and costs</li>
                     </ul>
                 </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">Summer 2025 &ndash; Fall 2025</div>
-                    <h3>Business Analyst Intern</h3>
+
+                <div class="job">
+                    <div class="job-head">
+                        <h3>Business Analyst Intern</h3>
+                        <span class="job-date">Summer 2025 &ndash; Fall 2025</span>
+                    </div>
+                    <p class="job-co">COCC &middot; Southington, CT</p>
                     <ul>
-                        <li>Led an internal audit that found five unbilled financial institutions</li>
-                        <li>Analyzed payment trends (Real-Time Payments, FedNow, ACH, wires, checks) for product teams</li>
-                        <li>Rebuilt a Smartsheet tracker to monitor product implementation status</li>
+                        <li>Found five financial institutions that weren't being billed during an internal audit</li>
+                        <li>Put together reports on payment trends (ACH, wires, FedNow, real-time payments) for product teams</li>
+                        <li>Rebuilt the Smartsheet tracker product teams use to follow implementations</li>
                     </ul>
                 </div>
             </div>
