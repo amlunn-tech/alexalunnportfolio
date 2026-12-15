@@ -1,6 +1,7 @@
 .postimage {
   width: 300px;
   height: 200px;
+  object-fit: cover;
   align-items: center;
   margin-bottom: 20px;
 }
@@ -8,6 +9,7 @@
 .images {
   width: 960px;
   height: 300px;
+  object-fit: cover;
 }
 
 .container {
