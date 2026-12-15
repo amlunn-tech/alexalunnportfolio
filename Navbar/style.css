@@ -2,7 +2,7 @@
   width: 550px;
 }
 body {
-  background-image: url('../images/notebook.png');
+  background-image: url('notebook.png');
   font-family: "Oswald", sans-serif;
   /*padding-top: 30px;*/
 }
