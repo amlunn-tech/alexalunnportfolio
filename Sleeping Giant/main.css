@@ -1,7 +1,7 @@
 body {
   /*font-family: Merriweather, open sans, serif; */
   font: 18px/27px Merriweather, "Open Sans", serif;
-  background: url("../images/textured_paper.png");
+  background: url("textured_paper.png");
   line-height: 27px;
   font-variant: bold;
   max-width: 960px;
