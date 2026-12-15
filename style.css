@@ -1,566 +1,150 @@
-/* Basic Reset and Global Styles */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+.postimage {
+  width: 550px;
 }
-
 body {
-    font-family: 'Roboto', sans-serif;
-    line-height: 1.6;
-    color: #333;
-    background-color: #f4f4f9; /* Light, clean background */
+  background-image: url('../images/leaves.png');
+  font-family: "Oswald", sans-serif;
+}
+.container {
+  width: 960px;
+  margin: auto;
 }
 
-.container {
-    width: 90%;
-    max-width: 1200px;
-    margin: 0 auto;
+.main {
+  background: white;
+  width: 600px;
+  margin-left: 20px;
+  margin-top: 20px;
+  padding: 25px;
+  border-right: 3px solid #bbbbbb;
+}
+
+.sidebar {
+  background: white;
+  width: 300px;
+  padding: 25px;
+  margin-top: 20px;
+  border-bottom-right-radius: 10%;
+}
+
+.columns {
+  display: flex;
+  align-items: flex-start;
+}
+
+.profileimage {
+  border-radius: 25%;
+  width: 200px;
+}
+
+.header{
+  padding: 25px;
+  margin:auto;
+  background: white;
+  border-right: 3px solid #bbbbbb;
+
+}
+
+
+h1 {
+  font-size: 55px;
+  margin-bottom: 0;
+}
+h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+p {
+  line-height: 1.5;
+}
+
+.byline {
+  color: #bbbbbb;
+  border-top: 1px solid #bbbbbb;
+  padding-top: 10px;
+  margin-bottom: 60px;
 }
 
 a {
-    text-decoration: none;
-    color: #007bff;
-    transition: color 0.3s;
+  color: #ff3300;
+  text-decoration: none;
 }
-a:hover {
-    color: #0056b3;
-}
-
-/* Add space and increase font size for all generic paragraphs (Readability Fix) */
-p {
-    margin-bottom: 1.0em;
-    font-size: 1.05em;
-}
-
-
-/* --- Header & Navigation --- */
-header {
-    background: #fff;
-    padding: 15px 0;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
-
-    /* STICKY HEADER FIX */
-    position: fixed;
-    top: 0;
-    width: 100%;
-    z-index: 1000;
-}
-
-header nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.logo {
-    font-size: 1.5em;
-    font-weight: 700;
-    color: #333;
-}
-
-header nav ul {
-    list-style: none;
-    display: flex;
-}
-
-header nav ul li {
-    margin-left: 25px;
-}
-
-/* Dropdown Container for Projects/Certifications */
-header nav ul li.dropdown {
-    position: relative;
-    display: inline-block;
-}
-
-
-header nav ul li a {
-    color: #555;
-    font-weight: 400;
-}
-header nav ul li a:hover {
-    color: #007bff;
-}
-
-/* Dropdown Content (The Menu) */
-.dropdown-content {
-    display: none;
-    position: absolute;
-    background-color: #fff;
-    min-width: 200px;
-    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
-    z-index: 1001;
-    top: 100%;
-    left: 0;
-    border-radius: 0 0 5px 5px;
-}
-
-/* Links inside the dropdown */
-.dropdown-content a {
-    color: #333;
-    padding: 12px 16px;
-    text-decoration: none;
-    display: block;
-    text-align: left;
-    font-weight: 400;
-}
-
-.dropdown-content a:hover {
-    background-color: #f4f4f9;
-    color: #007bff;
-}
-
-/* Show the dropdown menu on hover */
-.dropdown:hover .dropdown-content {
-    display: block;
-}
-
-
-/* --- Hero/About Section --- */
-.hero {
-    /* STICKY HEADER COMPENSATION */
-    padding: 80px 0;
-    padding-top: 100px; /* Pushes content down below the fixed header */
-
-    background: #fff;
-}
-
-.hero-content {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-}
-
-/* Circular Profile Photo (Larger Frame) */
-.profile-photo {
-    width: 300px;
-    height: 300px;
-    border-radius: 50%;
-    object-fit: cover;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-    flex-shrink: 0;
-}
-
-.about-text {
-    flex: 1;
-}
-
-.about-text h1 {
-    font-size: 2.5em;
-    color: #2c3e50;
-    margin-bottom: 5px;
-}
-
-.about-text h2 {
-    font-size: 1.2em;
-    color: #007bff;
-    font-weight: 400;
-    margin-bottom: 20px;
-}
-
-.hero-buttons {
-    margin-top: 20px;
-}
-
-.button {
-    display: inline-block;
-    padding: 10px 25px;
-    border-radius: 5px;
-    margin-right: 15px;
-    font-weight: 700;
-    transition: background-color 0.3s, color 0.3s;
-}
-
-.primary {
-    background-color: #007bff;
-    color: #fff;
-}
-.primary:hover {
-    background-color: #0056b3;
-}
-
-.secondary {
-    background-color: #fff;
-    color: #007bff;
-    border: 2px solid #007bff;
-}
-.secondary:hover {
-    background-color: #f0f0f0;
-}
-
-
-/* --- Projects Section --- */
-.projects {
-    padding: 60px 0;
-    background-color: #f4f4f9;
-    text-align: center;
-}
-
-.projects h2 {
-    font-size: 2em;
-    margin-bottom: 10px;
-    color: #2c3e50;
-}
-
-.projects .subtitle {
-    margin-bottom: 40px;
-    color: #666;
-}
-
-.project-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 30px;
-}
-
-.project-card {
-    background: #fff;
-    border-radius: 8px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-    text-align: left;
-    overflow: hidden;
-    transition: transform 0.3s, box-shadow 0.3s;
-    display: flex;
-    flex-direction: column;
-    padding: 15px;
-
-    width: 100%;
-    max-width: 350px;
-}
-
-.project-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-}
-
-.project-card h3 {
-    padding: 0;
-    margin-bottom: 10px;
-    color: #007bff;
-    font-size: 1.2em;
-}
-
-/* Overrides generic p rule */
-.project-card p {
-    padding: 0;
-    margin-bottom: 15px;
-    font-size: 0.9em;
-    color: #555;
-}
-
-.card-link {
-    display: inline-block;
-    color: #007bff;
-    font-weight: 700;
-    margin-top: auto;
-}
-
-
-/* ------------------------------------------------------------------- */
-/* --- Skills & Certifications Section (3D FLIP CARD STYLES) --- */
-/* ------------------------------------------------------------------- */
-.skills-certifications {
-    padding: 60px 0;
-
-    /* STICKY HEADER COMPENSATION */
-    padding-top: 100px;
-
-    text-align: center;
-    background-color: #fff;
-}
-
-.skills-certifications h2 {
-    font-size: 2em;
-    margin-bottom: 30px;
-    color: #2c3e50;
-}
-
-.skills-grid {
-    display: flex;
-    gap: 30px;
-    justify-content: center;
-    flex-wrap: wrap;
-}
-
-/* 1. The main container for the flip card */
-.flip-card {
-    background-color: transparent;
-    width: 300px;
-    height: 300px;
-    perspective: 1000px;
-    flex: 1 1 250px;
-    min-width: 250px;
-    max-width: 350px;
-}
-
-/* 2. The container that performs the actual flip */
-.flip-card-inner {
-    position: relative;
-    width: 100%;
-    height: 100%;
-    text-align: center;
-    transition: transform 0.8s;
-    transform-style: preserve-3d;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
-    border-radius: 8px;
-}
-
-/* 3. The flip effect on hover */
-.flip-card:hover .flip-card-inner {
-    transform: rotateY(180deg);
-}
-
-/* 4. Position front and back side */
-.flip-card-front, .flip-card-back {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    -webkit-backface-visibility: hidden;
-    backface-visibility: hidden;
-    border-radius: 8px;
-}
-
-/* Front Side Styling (Logo/Badge) */
-.flip-card-front {
-    background-color: #f0f0f5;
-    color: #2c3e50;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
-}
-
-.cert-logo {
-    /* Set fixed size for the logo container */
-    width: 100px;
-    height: 100px;
-    margin-bottom: 15px;
-
-    /* Image filling properties */
-    object-fit: cover;
-
-    /* Make the frame circular */
-    border-radius: 50%;
-    border: 3px solid #ccc;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-}
-
-.flip-card-front h3 {
-    font-size: 1.4em;
-    color: #007bff;
-    margin: 0;
-}
-
-/* Back Side Styling (Certification Details) - SCROLLBAR ACTIVE */
-.flip-card-back {
-    background-color: #007bff;
-    color: white;
-    transform: rotateY(180deg);
-    text-align: center;
-
-    /* Flex setup to space content correctly */
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    align-items: center;
-
-    padding: 15px;
-    overflow: hidden;
-}
-
-.flip-card-back h3 {
-    font-size: 1.4em;
-    margin-bottom: 10px;
-    color: white;
-    border: none;
-    flex-shrink: 0;
-}
-
-/* Overrides generic p rule */
-.flip-card-back p {
-    /* Slightly bigger font for readability inside the card */
-    font-size: 0.95em;
-    margin: 5px 0 10px;
-    color: #eaf4ff;
-
-    word-wrap: break-word;
-    flex-grow: 1;
-    text-align: center;
-
-    /* SCROLLBAR ACTIVATED */
-    overflow-y: auto;
-}
-
-.cert-link {
-    color: white;
-    font-weight: 700;
-    border: 2px solid white;
-    padding: 10px 18px;
-    border-radius: 5px;
-    transition: background-color 0.3s;
-    flex-shrink: 0;
-}
-
-.cert-link:hover {
-    background-color: white;
-    color: #007bff;
-}
-
-/* --- Footer & Contact (REVISED) --- */
-footer {
-    background: #333;
-    color: #fff;
-    padding-top: 40px;
-}
-
-.footer-content {
-    /* Professional two-column layout */
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid #444;
-    padding-bottom: 30px;
-}
-
-.contact-info {
-    /* Left side: Text content */
-    flex: 1;
-    text-align: left;
-}
-
-.contact-info h3 {
-    color: white;
-    margin-bottom: 10px;
-    font-size: 1.5em;
-}
-
-/* Overrides generic p rule */
-.contact-info p {
-    color: #ccc;
-    font-size: 0.9em;
-    padding-right: 20px;
-    margin-bottom: 0;
-}
-
-
-.contact-links {
-    /* Right side: Buttons */
-    display: flex;
-    gap: 15px;
-    flex-shrink: 0;
-}
-
-.contact-link {
-    display: inline-block;
-    padding: 10px 20px;
-    border-radius: 5px;
-    font-weight: 700;
-    color: #fff;
-    transition: background-color 0.3s;
-}
-
-.email { background-color: #d44638; }
-.linkedin { background-color: #0e76a8; }
-.github { background-color: #555; }
-
-.email:hover { background-color: #b0362b; }
-.linkedin:hover { background-color: #095982; }
-.github:hover { background-color: #222; }
-
 
 .copyright {
-    text-align: center;
-    padding: 15px 0;
-    font-size: 0.8em;
-    background-color: #222;
-    color: #999;
+  text-align: center;
 }
 
-/* Overrides generic p rule */
-.copyright p {
-    margin-bottom: 0;
+.profile {
+  text-align: center;
 }
 
-
-/* ------------------------------------------------------------------- */
-/* --- Media Queries for Responsiveness --- */
-/* ------------------------------------------------------------------- */
-
-@media (max-width: 992px) {
-    /* Collapse hero section */
-    .hero-content {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .profile-photo {
-        width: 180px;
-        height: 180px;
-        margin-bottom: 20px;
-    }
-
-    header nav {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-    header nav ul {
-        margin-top: 10px;
-        justify-content: center;
-        width: 100%;
-        flex-wrap: wrap;
-    }
-    header nav ul li {
-        margin: 5px 10px;
-    }
-
-    /* Certifications: Two cards per row on tablets */
-    .flip-card {
-        flex: 1 1 45%;
-        max-width: 45%;
-        margin-bottom: 30px;
-    }
-
-    /* Fix: Collapse dropdown on smaller screens */
-    .dropdown-content {
-        min-width: 100%;
-        box-shadow: none;
-        border-radius: 0;
-        position: static;
-        background: #f0f0f0;
-    }
-    .dropdown:hover .dropdown-content {
-        display: block;
-    }
+ul {
+  list-style-type: none;
 }
 
-@media (max-width: 600px) {
-    .hero-buttons a {
-        display: block;
-        margin: 10px 0;
-    }
+.socialmedia {
+  display: inline-block;
+}
 
-    /* Certifications: One card per row on mobile phones */
-    .flip-card {
-        flex: 1 1 100%;
-        max-width: 100%;
-    }
+ol {
+  list-style-type: upper-roman;
+}
 
-    /* Footer: Stacks on mobile */
-    .footer-content {
-        flex-direction: column;
-        text-align: center;
-        gap: 20px;
-    }
+@media (max-width: 1060px) {
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+  }
+  .columns {
+    display: block;
+    height: auto;
+    width: 100%;
+    border-radius: 0;
+  }
+  .sidebar {
+    width: 100%;
+    margin: 0;
+    margin-bottom: 20px;
+  }
+  .main {
+    width: 100%;
+    margin: 0;
+    border-right: 4px solid #bbbbbb;
+  }
+  .header {
+    width: 100%;
+    margin: 0;
+    margin-bottom: 20px;
+    border-right: 4px solid #bbbbbb;
+  }
+  .container {
+    width: 100%;
+    padding: 0;
+  }
+  h1 {
+    width: 100%;
+  }
+  img {
+    width: 100%;
+    height: auto;
+  }
+  .postimage {
+  width: 100%;
+  height: auto;
+}
+}
 
-    .contact-info {
-        text-align: center;
-        padding-right: 0;
-    }
+.hidden {
+  display: none;
+}
 
-    .contact-links {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
+.answer {
+  color:darkblue;
+}
+
+.favoritequote {
+  color:blue;
 }
