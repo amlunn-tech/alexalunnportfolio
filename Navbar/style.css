@@ -1,0 +1,126 @@
+.postimage {
+  width: 550px;
+}
+body {
+  background-image: url('../images/notebook.png');
+  font-family: "Oswald", sans-serif;
+  /*padding-top: 30px;*/
+}
+.container {
+  width: 960px;
+  margin: auto;
+}
+
+.main {
+  background: white;
+  width: 600px;
+  margin-right: 20px;
+  padding: 25px;
+}
+
+.sidebar {
+  background: white;
+  width: 340px;
+  padding: 25px;
+  border-left: 3px solid #bbbbbb;
+  border-bottom: 3px solid #bbbbbb;
+}
+
+.columns {
+  display: flex;
+  align-items: flex-start;
+}
+
+.profileimage {
+  border-radius: 25%;
+  width: 200px;
+}
+h1 {
+  font-size: 55px;
+  margin-bottom: 0;
+}
+
+h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+p {
+  line-height: 1.5;
+}
+
+.byline {
+  color: #bbbbbb;
+  border-top: 1px solid #bbbbbb;
+  padding-top: 10px;
+  margin-bottom: 60px;
+}
+
+a {
+  color: #ff3300;
+  text-decoration: none;
+}
+.profile {
+  text-align: center;
+}
+ul {
+  list-style-type: none;
+}
+
+.socialmedia {
+  display: inline-block;
+}
+
+ol {
+  list-style-type: upper-roman;
+}
+.nav {
+  background-color: black;
+  height: 60px;
+  margin-bottom: 20px;
+  padding-left: 25px;
+  /*position: fixed;
+  top: 0;
+  width: 100%;
+  left: 0;
+  text-align: center;*/
+}
+
+.navitem {
+  color: white;
+  line-height: 60px;
+  display: inline-block;
+  min-width: 100px;
+  text-align: center;
+}
+
+.navitem:hover {
+  background-color: #bbbbbb;
+}
+
+* {
+  box-sizing: border-box;
+}
+@media (max-width: 1060px) {
+
+  .container {
+    width: 100%;
+  }
+  .columns {
+    display: block;
+  }
+  .main {
+    width: 100%;
+  }
+  .sidebar {
+    width: 100%;
+    border: 0px;
+  }
+  .postimage {
+    width: 100%;
+  }
+  .nav {
+    text-align: center;
+    padding: 0;
+  }
+}
