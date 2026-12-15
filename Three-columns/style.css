@@ -1,0 +1,226 @@
+.postimage {
+  width: 300px;
+  height: 200px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.images {
+  width: 960px;
+  height: 300px;
+}
+
+.container {
+  width: 960px;
+  margin: auto;
+}
+
+.header {
+  display: flex;
+  color: #efefef;
+  border-bottom: 5px solid #efefef;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding: 10px;
+  align-items:center;
+}
+
+.logo {
+  border-radius: 25%;
+  width: 150px;
+}
+
+.title {
+  text-align: right;
+  float: right;
+}
+
+.featuredwork {
+  margin-bottom: 30px;
+}
+
+.muffins {
+  background-color: #efefef;
+  height: 400px;
+  width: 300px;
+  text-align: left;
+  color: #696969;
+  font-family: "lato", sans-serif;
+}
+
+.fresh {
+  background-color: #efefef;
+  height: 400px;
+  width: 300px;
+  text-align: left;
+  color: #696969;
+  font-family: "lato", sans-serif;
+}
+
+.buycicle {
+  background-color: #efefef;
+  height: 400px;
+  width: 300px;
+  text-align: left;
+  color: #696969;
+  font-family: "lato", sans-serif;
+}
+
+.copyright {
+  background-color: white;
+  text-align: center;
+  color: #696969;
+  font-family: "lato", sans-serif;
+  margin: 0;
+}
+
+body {
+  margin: 0;
+}
+
+
+
+.columns {
+  display: flex;
+  background-color: white;
+/*  align-items: center;*/
+  justify-content: space-between;
+  padding-bottom: 10px;
+}
+
+
+
+.bottomline {
+  color: #efefef;
+  border-bottom: 5px solid #efefef;
+  padding-top: 10px;
+  margin-top: 10px;
+}
+
+h1 {
+  font-size: 45px;
+  margin-bottom: 0px;
+  text-align: right;
+  color: #696969;
+  margin-top: 0px;
+  font-family: "lora", sans-serif;
+}
+
+h2 {
+  font-size:30px;
+  text-align: right;
+  color: #696969;
+  padding-bottom: 20px;
+  font-family: "lato", sans-serif;
+}
+
+h3 {
+ font-size: 45px;
+ text-align: center;
+ color: #696969;
+ padding-bottom: 20px;
+ font-family: "lato", sans-serif;
+}
+
+h4 {
+  font-size: 20px;
+  color: #fd3800;
+  text-align: center;
+}
+
+a {
+  color: #fd3800;
+  text-decoration: none;
+}
+
+.nav {
+  background-color: #696969;
+  height: 60px;
+  margin-bottom: 20px;
+  padding-left: 25px;
+}
+
+.navitem {
+  color: white;
+  line-height: 60px;
+  display: inline-block;
+  min-width: 100px;
+  text-align: center;
+}
+
+.navitem:hover {
+  background-color: #fd3800;
+}
+
+
+@media (max-width: 1060px) {
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+  }
+  .columns {
+    display: block;
+    height: auto;
+    width: 100%;
+    border-radius: 0;
+  }
+  .muffins {
+    width: 100%;
+  }
+  .buycicle {
+    width: 100%;
+  }
+  .fresh {
+    width: 100%;
+  }
+  .container {
+    width: 100%;
+  }
+  .header {
+   display: block;
+   text-align: center;
+   padding-bottom: 200px;
+   border-bottom: 5px solid #efefef;
+
+  }
+  .logo {
+    width: 60%;
+    margin: 0, auto;
+  }
+  .images {
+    width: 100%;
+    height: auto;
+  }
+  .postimage {
+    width: 100%;
+  }
+  h1 {
+    width: 100%;
+    text-align: center;
+  }
+  h2 {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+  .title {
+    display: block;
+    text-align: center;
+    margin-bottom: 10;
+    width: 100%;
+  }
+  .bottomline {
+  width: 100%;
+  border-bottom: 5px solid #efefef;
+  margin-top: 10px;
+  }
+  .nav {
+    text-align: center;
+    padding: 0;
+  }
+  p {
+    margin: 5px;
+  }
+}
